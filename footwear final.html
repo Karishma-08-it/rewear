@@ -1,0 +1,698 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Footwear Outfits - ReWear</title>
+
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Bootstrap Icons -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+:root {
+    --brand: #ff3f6c;
+    --ink: #6F5738;
+    --muted: #817359;
+    --line: #E4D1B3;
+}
+
+body {
+    font-family: 'Assistant', sans-serif;
+    color: var(--ink);
+    background: #F6EFE5;
+}
+
+/* Navbar */
+
+.navbar {
+    background: #6F5738;
+    border-bottom: 1px solid var(--line);
+}
+
+.navbar-brand {
+    font-weight: 700;
+    font-size: 1.5rem;
+    color: #FFFFFF !important;
+}
+
+.nav-link {
+    font-weight: 600;
+    letter-spacing: .5px;
+    color: #FFFFFF !important;
+}
+
+.nav-link:hover {
+    color: var(--brand) !important;
+}
+
+/* Heading */
+
+.page-head {
+    padding: 28px 0 20px;
+}
+
+.page-head h1 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #6F5738;
+}
+
+/* Product Grid */
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 263px);
+    justify-content: space-between;
+    column-gap: 40px;
+    row-gap: 42px;
+    max-width: 695px;
+    margin: 0 auto;
+    padding-bottom: 50px;
+}
+
+/* Product Card */
+
+.product-card {
+    position: relative;
+    width: 100%;
+}
+
+/* Image */
+
+.img-wrap {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    overflow: hidden;
+    background: #6F5738;
+}
+
+.img-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform .5s ease;
+}
+
+.product-card:hover .img-wrap img {
+    transform: scale(1.04);
+}
+
+/* Rating */
+
+.rating {
+    position: absolute;
+    left: 8px;
+    bottom: 8px;
+    background: rgba(255,255,255,.92);
+    color: #282c3f;
+    padding: 2px 8px;
+    font-size: .8rem;
+    font-weight: 700;
+}
+
+.rating i {
+    color: #14958f;
+}
+
+/* New Tag */
+
+.tag-new {
+    position: absolute;
+    top: 10px;
+    left: 0;
+    background: var(--brand);
+    color: #FFFFFF;
+    font-size: .7rem;
+    font-weight: 700;
+    padding: 3px 12px 3px 8px;
+    z-index: 1;
+}
+
+/* Product Information */
+
+.info {
+    padding: 10px 2px 0;
+}
+
+.brand-name {
+    font-weight: 700;
+    font-size: 1.05rem;
+    margin: 0;
+    color: #6F5738;
+}
+
+.p-name {
+    color: var(--muted);
+    margin: 0;
+    font-size: .95rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.price {
+    font-weight: 700;
+    color: #6F5738;
+}
+
+.mrp {
+    color: var(--muted);
+    text-decoration: line-through;
+    font-size: .85rem;
+    margin: 0 6px;
+}
+
+.off {
+    color: #ffb18e;
+    font-size: .85rem;
+}
+
+
+/* Wishlist Button */
+
+.wish-btn {
+    width: 100%;
+    background: #E4D1B3;
+    border: 1px solid #6F5738;
+    padding: 8px;
+    font-weight: 700;
+    font-size: .9rem;
+    letter-spacing: .5px;
+    margin-bottom: 8px;
+    color: #6F5738;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.wish-btn:hover {
+    border-color: var(--brand);
+    color: var(--brand);
+}
+
+.wish-btn.active {
+    color: var(--brand);
+    border-color: var(--brand);
+    background: #D8C3A2;
+}
+
+.wish-btn.active i {
+    color: var(--brand);
+}
+
+/* Show Now Button */
+
+.shop-btn,
+.show-btn {
+    width: 100%;
+    background: #D8C3A2;
+    color: #6F5738;
+    border: 1px solid #6F5738;
+    padding: 9px;
+    font-weight: 700;
+    font-size: .9rem;
+    letter-spacing: .5px;
+    margin-top: 8px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.shop-btn:hover,
+.show-btn:hover {
+    background: #6F5738;
+    color: #FFFFFF;
+}
+
+/* Wishlist Count */
+
+.wishlist-count {
+    color: #FFFFFF;
+    font-weight: 700;
+}
+
+/* Responsive */
+
+@media (max-width: 650px) {
+
+    .products-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: 18px;
+        row-gap: 30px;
+        max-width: 100%;
+    }
+
+    .brand-name {
+        font-size: .9rem;
+    }
+
+    .p-name,
+    .price {
+        font-size: .8rem;
+    }
+
+    .mrp,
+    .off {
+        font-size: .7rem;
+    }
+
+    .wish-btn,
+    .show-btn,
+    .shop-btn {
+        font-size: .75rem;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar navbar-expand-lg sticky-top">
+
+    <div class="container">
+
+        <a class="navbar-brand" href="#">ReWear</a>
+
+        <button class="navbar-toggler bg-light" type="button"
+        data-bs-toggle="collapse" data-bs-target="#menu">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+
+            <ul class="navbar-nav me-auto">
+
+                
+
+            </ul>
+
+            <span class="wishlist-count">
+                <i class="bi bi-heart-fill"></i>
+                Wishlist: <span id="count">0</span>
+            </span>
+
+        </div>
+
+    </div>
+
+</nav>
+
+<!-- WOMEN FOOTWEAR PRODUCTS -->
+
+<main class="container">
+
+    <div class="page-head">
+        <h1>Women Footwear</h1>
+    </div>
+
+    <div class="products-grid">
+
+        <!-- PRODUCT 1 -->
+
+        <div class="product-card" data-id="1">
+
+            <div class="img-wrap">
+
+                <img src="https://images-static.nykaa.com/media/catalog/product/0/2/0241b804027920_1.jpg?tr=w-500" alt="Women Dress 1">
+
+                <span class="rating">4.2 <i class="bi bi-star-fill"></i> | 1.2k</span>
+
+            </div>
+
+            <div class="info">
+
+                <button class="wish-btn" onclick="toggleWishlist(this)">
+                    <i class="bi bi-heart"></i> WISHLIST
+                </button>
+
+                <h3 class="brand-name">Mochi</h3>
+                <p class="p-name">White Stiletto Heels</p>
+
+                <p class="m-0">
+                    <span class="price">Rs. 3541</span>
+                    <span class="mrp">Rs. 6499</span>
+                    <span class="off">(70% OFF)</span>
+                </p>
+
+                <button class="show-btn" onclick="showProduct('Mochi - White Stiletto Heels','Rs. 741')">
+                    SHOW NOW
+                </button>
+
+            </div>
+        </div>
+
+        <!-- PRODUCT 2 -->
+
+        <div class="product-card" data-id="2">
+
+            <div class="img-wrap">
+
+                <img src="https://assets.myntassets.com/w_200,q_50,,dpr_3,fl_progressive,f_webp/assets/images/2026/SEPTEMBER/10/572f4c17b9814f93a39f908425ccc93a.jpg" alt="Women Dress 2">
+
+                <span class="rating">4.1 <i class="bi bi-star-fill"></i> | 1.6k</span>
+
+            </div>
+
+            <div class="info">
+
+                <button class="wish-btn" onclick="toggleWishlist(this)">
+                    <i class="bi bi-heart"></i> WISHLIST
+                </button>
+
+                <h3 class="brand-name">Catwalk</h3>
+                <p class="p-name">White Lace Block Heels</p>
+
+                <p class="m-0">
+                    <span class="price">Rs. 909</span>
+                    <span class="mrp">Rs. 3499</span>
+                    <span class="off">(74% OFF)</span>
+                </p>
+
+                <button class="show-btn" onclick="showProduct('Catwalk - White Lace Block Heels','Rs. 909')">
+                    SHOW NOW
+                </button>
+
+            </div>
+        </div>
+
+        <!-- PRODUCT 3 -->
+
+        <div class="product-card" data-id="3">
+
+            <div class="img-wrap">
+
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWd5EulNDlzqtgjrCxh3zoyyi2YjojpSHG_FwnklVOFb9hP_yGQEvJCKc&s=10" alt="Women Dress 3">
+
+                <span class="rating">4.3 <i class="bi bi-star-fill"></i> | 980</span>
+
+            </div>
+
+            <div class="info">
+
+                <button class="wish-btn" onclick="toggleWishlist(this)">
+                    <i class="bi bi-heart"></i> WISHLIST
+                </button>
+
+                <h3 class="brand-name">Sole Threads</h3>
+                <p class="p-name">Brown Bow Sneakers</p>
+
+                <p class="m-0">
+                    <span class="price">Rs. 1599</span>
+                    <span class="mrp">Rs. 3999</span>
+                    <span class="off">(67% OFF)</span>
+                </p>
+
+                <button class="show-btn" onclick="showProduct('Sole Threads - Brown Bow Sneakers','Rs. 1099')">
+                    SHOW NOW
+                </button>
+
+            </div>
+        </div>
+
+        <!-- PRODUCT 4 -->
+
+        <div class="product-card" data-id="4">
+
+            <div class="img-wrap">
+
+                <img src="https://ae-pic-a1.aliexpress-media.com/kf/Sb3fa3eaa553f41fc8f3eb0ab70ae1855i.jpg" alt="Women Dress 4">
+
+                <span class="rating">4.0 <i class="bi bi-star-fill"></i> | 2.1k</span>
+
+            </div>
+
+            <div class="info">
+
+                <button class="wish-btn" onclick="toggleWishlist(this)">
+                    <i class="bi bi-heart"></i> WISHLIST
+                </button>
+
+                <h3 class="brand-name">Walk Style</h3>
+                <p class="p-name">Beige Platform Slides</p>
+
+                <p class="m-0">
+                    <span class="price">Rs. 3649</span>
+                    <span class="mrp">Rs. 5999</span>
+                    <span class="off">(66% OFF)</span>
+                </p>
+
+                <button class="show-btn" onclick="showProduct('Walk Style - Beige Platform Slides','Rs. 649')">
+                    SHOW NOW
+                </button>
+
+            </div>
+        </div>
+
+    </div>
+
+</main>
+
+<!-- MEN FOOTWEAR PRODUCTS -->
+
+<main class="container">
+
+    <div class="page-head">
+        <h1>Men Footwear</h1>
+    </div>
+
+    <div class="products-grid">
+
+        <!-- MEN PRODUCT 1 -->
+
+        <div class="product-card" data-id="5">
+
+            <div class="img-wrap">
+
+                <img src="https://img.tatacliq.com/images/i20//1348Wx2000H/MP000000014349232_1348Wx2000H_202409301720261.jpeg" alt="Men Footwear 1">
+
+                <span class="rating">3.9 <i class="bi bi-star-fill"></i> | 540</span>
+
+            </div>
+
+            <div class="info">
+
+                <button class="wish-btn" onclick="toggleWishlist(this)">
+                    <i class="bi bi-heart"></i> WISHLIST
+                </button>
+
+                <h3 class="brand-name">Campus</h3>
+                <p class="p-name">White Casual Sneakers</p>
+
+                <p class="m-0">
+                    <span class="price">Rs. 1599</span>
+                    <span class="mrp">Rs. 3199</span>
+                    <span class="off">(64% OFF)</span>
+                </p>
+
+                <button class="show-btn" onclick="showProduct('Campus - White Casual Sneakers','Rs. 799')">
+                    SHOW NOW
+                </button>
+
+            </div>
+        </div>
+
+        <!-- MEN PRODUCT 2 -->
+
+        <div class="product-card" data-id="6">
+
+            <div class="img-wrap">
+
+                <img src="https://imagescdn.louisphilippe.com/img/app/product/9/904190-19754795.jpg" alt="Men Footwear 2">
+
+                <span class="rating">4.4 <i class="bi bi-star-fill"></i> | 3.4k</span>
+
+            </div>
+
+            <div class="info">
+
+                <button class="wish-btn" onclick="toggleWishlist(this)">
+                    <i class="bi bi-heart"></i> WISHLIST
+                </button>
+
+                <h3 class="brand-name">Louis Philippe</h3>
+                <p class="p-name">Black Formal Loafers</p>
+
+                <p class="m-0">
+                    <span class="price">Rs. 3499</span>
+                    <span class="mrp">Rs. 6999</span>
+                    <span class="off">(70% OFF)</span>
+                </p>
+
+                <button class="show-btn" onclick="showProduct('Louis Philippe - Black Formal Loafers','Rs. 1499')">
+                    SHOW NOW
+                </button>
+
+            </div>
+        </div>
+
+        <!-- MEN PRODUCT 3 -->
+
+        <div class="product-card" data-id="7">
+
+            <div class="img-wrap">
+
+                <img src="https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/a/d/ad22b92Nike-CN9675-002_1.jpg?rnd=20200526195200&tr=w-1536" alt="Men Footwear 3">
+
+                <span class="rating">4.4 <i class="bi bi-star-fill"></i> | 3.4k</span>
+
+            </div>
+
+            <div class="info">
+
+                <button class="wish-btn" onclick="toggleWishlist(this)">
+                    <i class="bi bi-heart"></i> WISHLIST
+                </button>
+
+                <h3 class="brand-name">Nike</h3>
+                <p class="p-name">Black Sports Slides</p>
+
+                <p class="m-0">
+                    <span class="price">Rs. 1599</span>
+                    <span class="mrp">Rs. 4499</span>
+                    <span class="off">(70% OFF)</span>
+                </p>
+
+                <button class="show-btn" onclick="showProduct('Nike - Black Sports Slides','Rs. 1499')">
+                    SHOW NOW
+                </button>
+
+            </div>
+        </div>
+
+        <!-- MEN PRODUCT 4 -->
+
+        <div class="product-card" data-id="8">
+
+            <div class="img-wrap">
+
+                <img src="https://www.birkenstock.in/cdn/shop/products/1023942_f_closeup_f.jpg?v=1675836073&width=1500" alt="Men Footwear 4">
+
+                <span class="rating">4.4 <i class="bi bi-star-fill"></i> | 3.4k</span>
+
+            </div>
+
+            <div class="info">
+
+                <button class="wish-btn" onclick="toggleWishlist(this)">
+                    <i class="bi bi-heart"></i> WISHLIST
+                </button>
+
+                <h3 class="brand-name">Birkenstock</h3>
+                <p class="p-name">Brown Double Strap Sandals</p>
+
+                <p class="m-0">
+                    <span class="price">Rs. 1499</span>
+                    <span class="mrp">Rs. 4999</span>
+                    <span class="off">(70% OFF)</span>
+                </p>
+
+                <button class="show-btn" onclick="showProduct('Birkenstock - Brown Double Strap Sandals','Rs. 1499')">
+                    SHOW NOW
+                </button>
+
+            </div>
+        </div>
+
+    </div>
+
+</main>
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+// Get saved wishlist
+
+let wishlist = JSON.parse(localStorage.getItem("myWishlist")) || [];
+
+// Update Wishlist Buttons
+
+function updateWishlist() {
+
+    document.querySelectorAll(".product-card").forEach(card => {
+
+        let id = card.dataset.id;
+        let button = card.querySelector(".wish-btn");
+
+        if (wishlist.includes(id)) {
+
+            button.classList.add("active");
+
+            button.innerHTML =
+            '<i class="bi bi-heart-fill"></i> ADDED TO WISHLIST';
+
+        } else {
+
+            button.classList.remove("active");
+
+            button.innerHTML =
+            '<i class="bi bi-heart"></i> WISHLIST';
+
+        }
+
+    });
+
+    document.getElementById("count").innerText = wishlist.length;
+
+    localStorage.setItem("myWishlist", JSON.stringify(wishlist));
+
+}
+
+// Toggle Wishlist
+
+function toggleWishlist(button) {
+
+    let card = button.closest(".product-card");
+    let id = card.dataset.id;
+
+    if (wishlist.includes(id)) {
+
+        wishlist = wishlist.filter(item => item !== id);
+
+    } else {
+
+        wishlist.push(id);
+
+    }
+
+    updateWishlist();
+
+}
+
+// Show Product
+
+function showProduct(name, price) {
+
+    alert(
+        "Product: " + name +
+        "\nPrice: " + price
+    );
+
+}
+
+// Load saved wishlist on page opening
+
+updateWishlist();
+
+</script>
+
+<!-- Bootstrap JS -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

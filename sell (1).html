@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ReWear - Sell Your Fashion</title>
+
+    <style>
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #F5EFE6;
+        }
+
+        header {
+            background-color: #A68A64;
+            color: white;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            letter-spacing: 3px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 12px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #EADBC8;
+        }
+
+        .container {
+            width: 400px;
+            background-color: #FFFDF8;
+            margin: 40px auto;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px #D6C5AE;
+        }
+
+        h2 {
+            text-align: center;
+            color: #806747;
+            font-size: 28px;
+        }
+
+        p {
+            text-align: center;
+            color: #9B876D;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            color: #6F5840;
+            font-weight: bold;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 11px;
+            margin-top: 7px;
+            border: 1px solid #D8C7B0;
+            background-color: #FAF6EF;
+            border-radius: 6px;
+            box-sizing: border-box;
+        }
+
+        textarea {
+            height: 80px;
+        }
+
+        button {
+            width: 100%;
+            padding: 13px;
+            margin-top: 22px;
+            background-color: #A68A64;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #806747;
+        }
+
+        footer {
+            background-color: #A68A64;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        @media(max-width: 500px) {
+            .container {
+                width: auto;
+                margin: 20px;
+            }
+
+            header {
+                flex-direction: column;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>ReWear</h1>
+
+        <nav>
+            <a href="C:\Users\HP\Documents\SDP\REWEAR\Home .html">Home</a>
+            <a href="C:\Users\HP\Downloads\category (1).html">Categories</a>
+            <a href="C:\Users\HP\Downloads\ReWear (2).html">About</a>
+        </nav>
+    </header>
+
+    <div class="container">
+
+        <h2>SELL YOUR STYLE</h2>
+
+        <p>Give your pre-loved fashion a new life!</p>
+
+        <form>
+
+            <label>Product Name</label>
+            <input type="text"
+            placeholder="Enter product name" required>
+
+            <label>Category</label>
+            <select required>
+                <option value="">Select Category</option>
+                <option>Men</option>
+                <option>Women</option>
+                <option>Footwear</option>
+                <option>Gadgets</option>
+            </select>
+
+            <label>Product Description</label>
+            <textarea
+            placeholder="Describe your product"
+            required></textarea>
+
+            <label>Price (₹)</label>
+            <input type="number"
+            placeholder="Enter selling price"
+            min="1" required>
+
+            <label>Product Condition</label>
+            <select required>
+                <option value="">Select Condition</option>
+                <option>Brand New</option>
+                <option>Like New</option>
+                <option>Good</option>
+                <option>Used</option>
+            </select>
+
+            <label>Upload Product Image</label>
+            <input type="file" accept="image/*" required>
+
+            <button onclick="window.location.href='list.html'">
+               SELL
+            </button>
+
+        </form>
+
+    </div>
+
+    <footer>
+        <p style="color:white;">
+            © 2026 REWEAR | Fashion Reimagined
+        </p>
+    </footer>
+
+</body>
+</html>

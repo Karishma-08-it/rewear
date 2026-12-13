@@ -1,0 +1,681 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<title>REWEAR - All Categories</title>
+
+<style>
+ {
+    margin : 0;
+     padding :0;
+    box-sizing : border-box;
+    font-family : Arial, sans-serif;
+}
+
+body {
+    background: #fffefa;
+    color: #20202a;
+}
+
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 8%;
+    background: white;
+    border-bottom: 1px solid #eee;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: black;
+}
+
+
+
+.nav-search {
+    width: 35%;
+    padding: 14px 20px;
+    border: none;
+    border-radius: 30px;
+    background: #f0f2f7;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color:white;
+    font-weight: bold;
+}
+
+.sell, .join {
+    background: #574638;
+    color: white ;
+    padding: 12px 22px;
+    border-radius: 25px;
+}
+
+
+.container {
+    width: 92%;
+    margin: 35px auto;
+}
+
+
+.search-box {
+    display: flex;
+    gap: 12px;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 17px;
+    border: 1px solid #ddd;
+    border-radius: 30px;
+    font-size: 16px;
+}
+
+.search-box button {
+    padding: 15px 28px;
+    border-radius: 30px;
+    border: 1px solid #574638;
+    background: white;
+    color: #574638;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.search-box .search-btn {
+    background: #574638;
+    color: white;
+}
+
+.tip {
+    margin: 10px 5px 30px;
+    color: #999;
+    font-size: 13px;
+}
+
+
+.content {
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    gap: 28px;
+}
+
+
+.filters h3 {
+    font-size: 16px;
+    margin: 0 0 10px;
+}
+
+.filters select {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #ddd;
+    border-radius: 25px;
+    background: white;
+    margin-bottom: 22px;
+    font-size: 14px;
+}
+
+.price-inputs {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 22px;
+}
+
+.price-inputs input {
+    width: 50%;
+    padding: 11px;
+    border: 1px solid #ddd;
+    border-radius: 25px;
+}
+
+
+.results {
+    color: #8290a4;
+    margin-bottom: 18px;
+    font-size: 17px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.card {
+    background: white;
+    border: 1px solid #eee;
+    border-radius: 22px;
+    overflow: hidden;
+}
+
+.card img {
+    width: 100%;
+    height: 267px;
+    object-fit: cover;
+}
+
+.product-info {
+    padding: 13px;
+}
+
+.product-info h3 {
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.price {
+    color: #25875a;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.seller {
+    color: #8290a4;
+    font-size: 12px;
+    margin-bottom: 13px;
+}
+
+.cart {
+    display: block;
+    text-align: center;
+    padding: 10px;
+    border: 1px solid #574638;
+    border-radius: 25px;
+    color: #574638;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.cart:hover {
+    background:#574638;
+    color: white;
+}
+
+
+footer {
+    background:#574638;
+    text-align: center;
+    padding: 30px;
+    margin-top: 50px;
+    color:white;
+}
+
+</style>
+</head>
+
+<body>
+
+
+<header class="navbar">
+    <div class="logo">ReWear</div>
+<input class="nav-search"
+           type="text"
+           placeholder="Search brands, styles, items...">
+    <nav class="nav-links">
+        <a href="#" class="sell">+ Sell</a>
+        <a href="#" style="color: #20202a;">Sign In</a>
+        <a href="#" class="join">Join Free</a>
+        
+    </nav>
+</header>
+<main class="container">  
+    <section>
+        <div class="search-box">
+            <input type="text"
+                   placeholder="Search brands, items, styles...">
+            <button>✧ AI</button>
+            <button class="search-btn">⌕ Search</button>
+        </div>
+        
+    </section>
+    <div class="content">  
+        <aside class="filters">
+            <h3>Category</h3>
+            <select>
+                <option>All categories</option>
+                <option>Women</option>
+                <option>Men</option>
+                <option>Shoes</option>
+                <option>Gadgets</option>
+            </select>
+            <h3>Brand</h3>
+            <select>
+                <option>All brands</option>
+                <option>Nike</option>
+                <option>Adidas</option>
+                <option>Zara</option>
+            </select>
+            <h3>Condition</h3>
+            <select>
+                <option>Any condition</option>
+                <option>Like New</option>
+                <option>Good</option>
+                <option>Used</option>
+            </select>
+            <h3>Size</h3>
+            <select>
+                <option>Any size</option>
+                <option>XS</option>
+                <option>S</option>
+                <option>M</option>
+                <option>L</option>
+                <option>XL</option>
+            </select>
+            <h3>Sort By</h3>
+            <select>
+                <option>Newest First</option>
+                <option>Price: Low to High</option>
+                <option>Price: High to Low</option>
+            </select>
+
+        </aside>
+
+        
+        <section>
+
+            <p class="results">26 results</p>
+            <div class="products">
+
+                
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnJtVZf5gfVVOdkNUjDsSW_oSysqT2PHKeYFSOwp60gL2TQTophvWAf_8&s=10"
+                         alt="HP PAVILION LAPTOP">
+
+                    <div class="product-info">
+                        <h3>HP PAVILION LAPTOP</h3>
+                        <p class="price">₹64,110</p>
+                        <p class="seller">@FashionCloset · 4.9 ★</p>
+                        <a href="#" class="cart">♡ WISHLIST</a>
+                    </div>
+                </div>
+
+                
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT82CqtfWQvvXuspE1dooRIQzdMOBuKeVPkrRmfvtDyEwjU1ZHXDNahD4Q&s=10"
+                         alt=" AirPods Pro3">
+
+                    <div class="product-info">
+                        <h3> AirPods Pro3</h3>
+                        <p class="price">₹908</p>
+                        <p class="seller">@ThriftStore · 4.8 ★</p>
+                        <a href="#" class="cart">♡ WISHLIST</a>
+                    </div>
+                </div>
+
+                
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgAXxIjteAKtuuDkz4CMUk_WYsgzk3kjkbqdt_lZUh8_k9ZKaspmTjzIUu&s=10"
+                         alt="SAMSUNG Galaxy smartwatch">
+
+                    <div class="product-info">
+                        <h3>SAMSUNG Galaxy smartwatch</h3>
+                        <p class="price">₹1,099</p>
+                        <p class="seller">@StyleQueen · 5.0 ★</p>
+                        <a href="#" class="cart">♡ WISHLIST</a>
+                    </div>
+                </div>
+
+                
+                <div class="card">
+                    <img src="https://lowestrate.in/wp-content/uploads/2024/07/710JwD0MP5L._SL1500_.jpg"
+                         alt="boAt
+Wireless Over-Ear Headphones">
+
+                    <div class="product-info">
+                        <h3>boAt
+Wireless Over-Ear Headphones</h3>
+                        <p class="price">₹1,199</p>
+                        <p class="seller">@ShoeWorld · 4.7 ★</p>
+                        <a href="#" class="cart">♡ WISHLIST</a>
+                    </div>
+                </div>
+
+                
+                <div class="card">
+                    <img src="https://images.samsung.com/is/image/samsung/p6pim/in/sm-x406bzaeinu/gallery/in-galaxy-tab-s10-lite-sm-x406-560692-sm-x406bzaeinu-548502755?$720_576_JPG$"
+                         alt="Samsung
+Galaxy tab">
+                    <div class="product-info">
+                        <h3>Samsung
+Galaxy tab</h3>
+                        <p class="price">₹68,999</p>
+                        <p class="seller">@BagStudio · 4.9 ★</p>
+                        <a href="#" class="cart">♡ WISHLIST</a>
+                    </div>
+                </div>
+
+                
+                <div class="card">
+                    <img src="https://assets.mspimages.in/wp-content/uploads/sites/5//2026/11/oppo34.jpg.jpeg"
+                         alt="OPPO
+Premium Smartphone">
+
+                    <div class="product-info">
+                        <h3>OPPO
+Premium Smartphone</h3>
+                        <p class="price">₹15,789</p>
+                        <p class="seller">@TechStore · 4.8 ★</p>
+                        <a href="#" class="cart">♡ WISHLIST</a>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQEu_83Hkim5zm6oIa-ssfsI3-jXpbQP2Y9k14coXB6w&s=10"
+                         alt="Ethnic Wear
+White Linen Kurta with Traditional Dhoti">
+
+                    <div class="product-info">
+                        <h3>Ethnic Wear
+White Linen Kurta with Traditional Dhoti</h3>
+                        <p class="price">₹1,099</p>
+                        <p class="seller">@StyleKing · 5.0 ★</p>
+                        <a href="#" class="cart">♡ WISHLIST</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://www.urbanofashion.com/cdn/shop/files/jakt-denimball-lblue_46136317-13f5-4a48-b128-4893e6bc9b90.webp?v=1766571706"
+                         alt="Urban Vogue
+Casual Wear">
+
+                    <div class="product-info">
+                        <h3>Urban Vogue
+Casual Wear</h3>
+                        <p class="price">₹741</p>
+                        <p class="seller">@StyleKing · 5.0 ★</p>
+                        <a href="#" class="cart">♡ WISHLIST</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://assets0.mirraw.com/images/14224493/image_original_zoom.jpeg?1783982504"
+                         alt="Royal Threads
+Brown Embroidered Kurta with White Palazz">
+
+                    <div class="product-info">
+                        <h3>Royal Threads
+Brown Embroidered Kurta with White Palazz</h3>
+                        <p class="price">₹1,150</p>
+                        <p class="seller">@StyleKing · 5.0 ★</p>
+                        <a href="#" class="cart">♡ WISHLIST</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://cdn.shopify.com/s/files/1/0718/8493/1389/files/japanese-streetwear-aesthetic-refresh.jpg?v=1787910072"
+                         alt="Urban Threads
+Japanese Streetwear">
+
+                    <div class="product-info">
+                        <h3>Urban Threads
+Japanese Streetwear</h3>
+                        <p class="price">₹999</p>
+                        <p class="seller">@StyleKing · 5.0 ★</p>
+                        <a href="#" class="cart">♡ WISHLIST</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRq43EsHpU9FXh0PcC3LQ9Bzb21vs6n1zhFXBGNlJb-h_Vj-iZ1imlHgjT&s=10"
+                         alt="Royal Threads
+Wedding & Festive Collection">
+
+                    <div class="product-info">
+                        <h3>Royal Threads
+Wedding & Festive Collection</h3>
+                        <p class="price">₹1,599</p>
+                        <p class="seller">@StyleKing · 5.0 ★</p>
+                        <a href="#" class="cart">♡ WISHLIST</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5gwIhHnVyvr6eAWZzVPCbfMrB9UfNSo-kG3XzShfApw&s=10"
+                         alt="Urban Vogue
+Streetwear Collection">
+
+                    <div class="product-info">
+                        <h3>Urban Vogue
+Streetwear Collection</h3>
+                        <p class="price">₹799</p>
+                        <p class="seller">@StyleKing · 5.0 ★</p>
+                        <a href="#" class="cart">♡ WISHLIST</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://m.media-amazon.com/images/I/51OI0-OjoBL._AC_UY1100_.jpg"
+                         alt="Oxolloxo
+Puff Sleeve Top">
+
+                    <div class="product-info">
+                        <h3>Oxolloxo
+Puff Sleeve Top</h3>
+                        <p class="price">₹789</p>
+                        <p class="seller">@StyleQueen · 5.0 ★</p>
+                        <a href="#" class="cart">♡ WISHLIST</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://img.tatacliq.com/images/i27//437Wx649H/MP000000028265485_437Wx649H_202509102249271.jpeg"
+                    
+                         alt="Fashion Dream
+Purple Kurta Set">
+
+                    <div class="product-info">
+                        <h3>Fashion Dream
+Purple Kurta Set</h3>
+                        <p class="price">₹945</p>
+                        <p class="seller">@StyleQueen · 5.0 ★</p>
+                        <a href="#" class="cart">♡ WISHLIST</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://www.polagoclothing.com/cdn/shop/files/PERIWINKLECOTTONDENIMDRESS1_768x.jpg?v=1784020120"
+                         alt="Style Avenue
+Blue Denim Dress">
+
+                    <div class="product-info">
+                        <h3>Style Avenue
+Blue Denim Dress</h3>
+                        <p class="price">₹799</p>
+                        <p class="seller">@dressWorld · 4.7 ★</p>
+                        <a href="#" class="cart">♡ WISHLIST</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://m.media-amazon.com/images/I/51byVybpxDL._AC_UY1100_.jpg"
+                         alt="Urbanic
+ Bodycon Dress">
+
+                    <div class="product-info">
+                        <h3>Urbanic
+Brown Bodycon Dress</h3>
+                        <p class="price">₹859</p>
+                        <p class="seller">@dressWorld · 4.7 ★</p>
+                        <a href="#" class="cart">♡ WISHLIST</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQokb89si6tKey2gsuanunO2LD2Sl82JWXuplaRKUjjLEPjbhjzDxDwSBVb&s=10"
+                         alt="Label Earthen
+Green Anarkali Dress">
+
+                    <div class="product-info">
+                        <h3>Label Earthen
+Green Anarkali Dress</h3>
+                        <p class="price">₹1,159</p>
+                        <p class="seller">@dressWorld · 4.7 ★</p>
+                        <a href="#" class="cart">♡ WISHLIST</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://rukminim2.flixcart.com/image/480/640/xif0q/dress/f/q/h/m-swaraa-mroon-heer-fashion-resized-original-imahjv7ag9udbzgs.jpeg?q=90"
+                         alt="Fashion World
+Maroon Maxi Dress">
+
+                    <div class="product-info">
+                        <h3>Fashion World
+Maroon Maxi Dress</h3>
+                        <p class="price">₹1,199</p>
+                        <p class="seller">@dressWorld · 4.7 ★</p>
+                        <a href="#" class="cart">♡ WISHLIST</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/a/d/ad22b92Nike-CN9675-002_1.jpg?rnd=20200526195200&tr=w-1536"
+                         alt="Nike
+Black Sports Slides">
+                         
+
+                    <div class="product-info">
+                        <h3>Nike
+Black Sports Slides</h3>
+                        <p class="price">₹1,199</p>
+                        <p class="seller">@ShoeWorld · 4.7 ★</p>
+                        <a href="#" class="cart">♡ WISHLIST</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWd5EulNDlzqtgjrCxh3zoyyi2YjojpSHG_FwnklVOFb9hP_yGQEvJCKc&s=10"
+                         alt="Sole Threads
+Brown Bow Sneakers">
+                         
+
+                    <div class="product-info">
+                        <h3>Sole Threads
+Brown Bow Sneakers</h3>
+                        <p class="price">₹1,099</p>
+                        <p class="seller">@ShoeWorld · 4.7 ★</p>
+                        <a href="#" class="cart">♡ WISHLIST</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://imagescdn.louisphilippe.com/img/app/product/9/904190-19754795.jpg"
+                         alt="Louis Philippe
+Black Formal Loafers">
+                         
+
+                    <div class="product-info">
+                        <h3>Louis Philippe
+Black Formal Loafers</h3>
+                        <p class="price">₹859</p>
+                        <p class="seller">@ShoeWorld · 4.7 ★</p>
+                        <a href="#" class="cart">♡ WISHLIST</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://www.birkenstock.in/cdn/shop/products/1023942_f_closeup_f.jpg?v=1675836073&width=1500"
+                         alt="Birkenstock
+Brown Double Strap Sandals">
+                         
+
+                    <div class="product-info">
+                        <h3>Birkenstock
+Brown Double Strap Sandals</h3>
+                        <p class="price">₹799</p>
+                        <p class="seller">@ShoeWorld · 4.7 ★</p>
+                        <a href="#" class="cart">♡ WISHLIST</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://img.tatacliq.com/images/i20//1348Wx2000H/MP000000014349232_1348Wx2000H_202409301720261.jpeg"
+                         alt="Campus
+White Casual Sneakers">
+                         
+
+                    <div class="product-info">
+                        <h3>Campus
+White Casual Sneakers</h3>
+                        <p class="price">₹999</p>
+                        <p class="seller">@ShoeWorld · 4.7 ★</p>
+                        <a href="#" class="cart">♡ WISHLIST</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://images-static.nykaa.com/media/catalog/product/0/2/0241b804027920_1.jpg?tr=w-500"
+                         alt="Mochi
+White Stiletto Heels">
+                    <div class="product-info">
+                        <h3>Mochi
+White Stiletto Heels</h3>
+                        
+                        <p class="price">₹899</p>
+                        <p class="seller">@ShoeWorld · 4.7 ★</p>
+                        <a href="#" class="cart">♡ WISHLIST</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://assets.myntassets.com/w_200,q_50,,dpr_3,fl_progressive,f_webp/assets/images/2026/SEPTEMBER/10/572f4c17b9814f93a39f908425ccc93a.jpg"
+                         alt="Catwalk
+White Lace Block Heels">
+                         
+
+                    <div class="product-info">
+                        <h3>Catwalk
+White Lace Block Heels</h3>
+                        
+                        <p class="price">₹1,499</p>
+                        <p class="seller">@ShoeWorld · 4.7 ★</p>
+                        <a href="#" class="cart">♡ WISHLIST</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://ae-pic-a1.aliexpress-media.com/kf/Sb3fa3eaa553f41fc8f3eb0ab70ae1855i.jpg"
+                         alt="Walk Style
+Beige Platform Slides">
+                         
+
+                    <div class="product-info">
+                        <h3>Walk Style
+Beige Platform Slides</h3>
+                        <p class="price">₹1,199</p>
+                        <p class="seller">@ShoeWorld · 4.7 ★</p>
+                        <a href="#" class="cart">♡ WISHLIST</a>
+                    </div>
+                </div>
+
+
+
+
+
+            </div>
+        </section>
+
+    </div>
+</main>
+
+<footer>
+    <h2 class="logo" style="color: white;">ReWear</h2>
+    <p>Give fashion a second chance.</p>
+    <p>© 2026 REWEAR. All rights reserved.</p>
+</footer>
+
+</body>
+</html>

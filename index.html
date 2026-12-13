@@ -1,0 +1,256 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>REWEAR</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 22px 8%;
+        }
+
+        .logo {
+           
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #574638;
+            margin-left: 25px;
+            font-size: 13px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 75px 20px 90px;
+        }
+
+        .tagline {
+            color: #8A775F;
+            font-size: 12px;
+            letter-spacing: 4px;
+            margin-bottom: 22px;
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 65px;
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: #A17D5E;
+            font-style: italic;
+        }
+
+        .hero p {
+            font-size: 14px;
+            color: #75685D;
+            line-height: 2;
+            margin-bottom: 35px;
+        }
+
+        /* Main framed box */
+        .choice-box {
+            background-color: #EAE0D3;
+            border: 2px solid #C5AD94;
+            max-width: 650px;
+            margin: 0 auto;
+            padding: 40px 25px;
+            border-radius: 5px;
+            box-shadow: 0 8px 25px rgba(80, 60, 40, 0.08);
+        }
+
+        .choice-box h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 27px;
+            margin-bottom: 12px;
+        }
+
+        .choice-box p {
+            font-size: 13px;
+            margin-bottom: 28px;
+            color: #75685D;
+        }
+
+        .buttons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 15px 30px;
+            text-decoration: none;
+            font-size: 12px;
+            letter-spacing: 1.5px;
+            font-weight: 600;
+            border: 1px solid #574638;
+            transition: 0.3s;
+        }
+
+        .shop {
+            background: #574638;
+            color: white;
+        }
+
+        .sell {
+            background: transparent;
+            color: #574638;
+        }
+
+        .shop:hover {
+            background: #80674F;
+        }
+
+        .sell:hover {
+            background: #574638;
+            color: white;
+        }
+
+        /* Bottom section */
+        .bottom-text {
+            text-align: center;
+            padding: 10px 20px 55px;
+        }
+
+        .bottom-text h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 24px;
+            margin-bottom: 12px;
+        }
+
+        .bottom-text p {
+            font-size: 13px;
+            color: #807368;
+        }
+
+        footer {
+            background: #574638;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 11px;
+            letter-spacing: 1px;
+        }
+
+        @media(max-width: 600px) {
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 8px;
+            }
+
+            .hero h1 {
+                font-size: 43px;
+            }
+
+            .choice-box {
+                padding: 30px 15px;
+            }
+
+            .buttons {
+                flex-direction: column;
+            }
+
+            .btn {
+                text-align: center;
+            }
+        }
+
+    </style>
+</head>
+
+<body style=" background-color: beige;
+            font-family: 'Poppins', sans-serif;
+            color: dark brown;">
+
+    <div style="background: #574638 ;color: white ;padding: 10px ;text-align: center ;font-size: 12px ;letter-spacing: 2px;">
+        ♻ GIVE YOUR CLOTHES A SECOND LIFE • WEAR MORE, WASTE LESS ♻
+    </div>
+
+    <nav>
+        <div style=" font-family: 'Book Antiqua', serif; font-size: 32px; font-weight: bold;  letter-spacing: 3px;">ReWear</div>
+
+        <div>
+            <a href="C:\Users\HP\Documents\SDP\REWEAR\Home .html">HOME</a>
+            <a href="C:\Users\HP\Downloads\rewear (shop).html">SHOP</a>
+            <a href="C:\Users\HP\Downloads\category (1).html"> CATEGORIES </a>
+            <a href="C:\Users\HP\Downloads\sell (1).html">SELL</a>
+            <a href="C:\Users\HP\Downloads\ReWear (2).html">ABOUT</a>
+            <a href="C:\Users\HP\Downloads\contact.html">CONTACT</a>
+            
+        </div>
+    </nav>
+
+    <section class="hero">
+   
+        <div class="tagline">
+            FASHION WITH A PURPOSE
+        </div>
+
+        <h1>
+            Give Fashion<br>
+            A <span>Second Life.</span>
+        </h1>
+
+        <p>
+            Your old favourites deserve another story.<br>
+            Discover pre-loved fashion, share your style<br>
+            and make a difference with every choice.
+        </p>
+
+        <div class="choice-box">
+
+            <h2>What brings you here today?</h2>
+
+            <p>
+                Find your next favourite outfit or give your
+                wardrobe a fresh start.
+            </p>
+
+            <div class="buttons">
+
+                <a href="C:\Users\HP\Downloads\rewear (shop).html" class="btn shop">
+                    START SHOPPING →
+                </a>
+
+                <a href="C:\Users\HP\Downloads\sell (1).html" class="btn sell">
+                    START SELLING →
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="bottom-text">
+
+        <h3>Wear It Again. Love It Again.</h3>
+
+        <p>
+            Small choices today. A greener tomorrow.
+        </p>
+
+    </section>
+
+    <footer>
+        © 2026 REWEAR | FASHION THAT CARES FOR THE PLANET
+    </footer>
+
+</body>
+</html>
